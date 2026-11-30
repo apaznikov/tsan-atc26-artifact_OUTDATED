@@ -1,4 +1,23 @@
-# Artifact: Instrumentation Optimization for Practical Dynamic Race Detection
+# ⚠️ OUTDATED SNAPSHOT: does not reproduce the published paper
+
+> [!CAUTION]
+> ## This is an early snapshot (23 September 2026). Do not use it as a baseline.
+>
+> - It was **not submitted** for artifact evaluation.
+> - Its compiler is **not** the one behind the numbers in the published ATC '26 paper, and it **does not
+>   produce those numbers**.
+> - It contains **soundness defects** (in escape analysis and in dominance-based elimination) that were found
+>   and fixed after this snapshot: an optimized build made with it can miss races that ThreadSanitizer reports.
+> - The statement below that "the camera-ready paper describes the compiler released here" is **wrong**.
+>
+> **The artifact for the published results will replace this content.** Until then, please contact the
+> authors.
+
+---
+
+*The text below is the snapshot's original README, kept unchanged.*
+
+## Snapshot artifact: Instrumentation Optimization for Practical Dynamic Race Detection
 
 This is the artifact for the ATC '26 paper *Instrumentation Optimization for Practical Dynamic Race
 Detection*. It contains the modified LLVM/ThreadSanitizer compiler the paper describes, its test suites, the benchmark
